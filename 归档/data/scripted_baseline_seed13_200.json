@@ -1,0 +1,1607 @@
+{
+  "physics_only": true,
+  "episodes": 200,
+  "successes": 21,
+  "results": [
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.8040745120608874,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.7904166394641654,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.3938135028327054,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3540953282724724,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.2663144136067029,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "red",
+      "success": true,
+      "best_alignment": 0.8895131305836718,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.26681235330667974,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7290888127244556,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.8004686837404494,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7019594600350456,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.09784161909879102,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.7667984608546372,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.34077230503978595,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.4712491519515096,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": true,
+      "best_alignment": 0.9874043917742813,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.9901761700448343,
+      "max_contacts": 2,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.2252435004283439,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3468060186849787,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": true,
+      "best_alignment": 0.8337764486719917,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7137355659815823,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3767401943475413,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.717129387816845,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3192775112024744,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.6915489820328651,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.9923358188810809,
+      "max_contacts": 2,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.8150622365995444,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": true,
+      "best_alignment": 0.8934175498205312,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.7994788203623671,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.6496436039065454,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.5551018523809783,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.13570923133366772,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.09219327742591205,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.11254073087938751,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "green",
+      "success": true,
+      "best_alignment": 0.8612145685774275,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "red",
+      "success": true,
+      "best_alignment": 0.9955835558582408,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.10468684733276583,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.3946174985860513,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7839628692497885,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.42754328710570405,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.7067720353589151,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": -0.008027097143024284,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.30258434812225876,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.38337520703074623,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.2458485082477052,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7123238418677751,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.16259887561327108,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.07205680806460088,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7231851173834583,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3311863469103668,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.1225527709113653,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "red",
+      "success": true,
+      "best_alignment": 0.959051522978434,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.6872581483471885,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": -0.08578762176819898,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.26554611381545107,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.7124716087208458,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "white",
+      "success": true,
+      "best_alignment": 0.9312412846789047,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.7679249685419364,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7608328081546152,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.7129230081418807,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.36026190737660796,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.19046249119747294,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.33001183364036896,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "green",
+      "success": true,
+      "best_alignment": 0.9238136317443444,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.9240331740972935,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7073997543382666,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.11845926625921019,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7107003884717452,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7845260318143229,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.14959332105337803,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7174714750648595,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.708555958683646,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.020420543512810148,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": -0.0022859457461645027,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.40775485808411827,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.5358192485638257,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.0966363862524692,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7090148568618378,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7167799679379613,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7258042980441336,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.7112660490247557,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.14678903445989225,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.35917350874469284,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": -0.04669404084138597,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.6876179820488423,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.3496268208294286,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "blue",
+      "success": true,
+      "best_alignment": 0.8780676871349232,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.790037960931731,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.11541787483361057,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.005364091746016764,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": true,
+      "best_alignment": 0.9905954976687589,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.7078383574241934,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.947368808970767,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.9631523355201621,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.576287759549021,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.2665301483100564,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "red",
+      "success": true,
+      "best_alignment": 0.978266427563158,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.07872118361968496,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "yellow",
+      "success": true,
+      "best_alignment": 0.9666778376222817,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.4170845658171584,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.4059060530806433,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.8066731708565453,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.7151085919021508,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.6986245134823263,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": -0.05154975705930741,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7615961996728451,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.3280497802940523,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.3571301231419882,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.5101700786462889,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.41970335904011014,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3859731388314911,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.6904234834612557,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "white",
+      "success": true,
+      "best_alignment": 0.9800809705652848,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": -0.0015432529347469554,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.6232924881248872,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.38971998518047024,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7685694894890773,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.34618283549511525,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.35112778369852843,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.3921995958952331,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.14715219002505872,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.04410283901219957,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.7036307980159037,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.3709225180468436,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.06012837576770322,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.9866686453670707,
+      "max_contacts": 2,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "white",
+      "success": true,
+      "best_alignment": 0.9502037132246899,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.722741519883077,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.9943098490044348,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.9272205821649053,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7082777271800631,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.4579038298031903,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.4216352455312301,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.14272265804693132,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.37982671415659985,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.18326392191605673,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.022974324435620253,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.1831238824101697,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.6613374180947044,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.9911057508610199,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.04378525897191157,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.21828512070635836,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.26270442466972505,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.15877615953490393,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.21834942242313524,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.13630352138867374,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.37402615871853456,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.3271023117791256,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "yellow",
+      "success": true,
+      "best_alignment": 0.9947878582262678,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.7294326674804259,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.0684692151687446,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.2570133503502571,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.9411377239408456,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.056572892372371786,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "orange",
+      "success": true,
+      "best_alignment": 0.8722496897986218,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.37120626354989744,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7221797770659132,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.6989711840268307,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.5112212300331447,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.8029646141151112,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.6980873021554632,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7063274295485357,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.6846376875869173,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.10748909412621398,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "green",
+      "success": true,
+      "best_alignment": 0.8978474989424774,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.7350161329795504,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.24494510804236053,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.16322453571022727,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.09770401690705996,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.17865774577043686,
+      "max_contacts": 3,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.9460274207908529,
+      "max_contacts": 2,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.383097763745252,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.11752392841860998,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.687507029088658,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": -0.01048681521446812,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7188095158105793,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "green",
+      "success": true,
+      "best_alignment": 0.8369164883246775,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.39667872396507,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.07306447213181544,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.7160000311928889,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7198358690434842,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.5869134338148456,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.7062038837765188,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.9361840241790916,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.5882325397576735,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.7178254866652944,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": -0.02434644265138743,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.7019893222658853,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.26773015667122474,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.9595643904204985,
+      "max_contacts": 2,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.6877844171505089,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "red",
+      "final_top_colour": "blue",
+      "success": false,
+      "best_alignment": 0.394543986776496,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "white",
+      "final_top_colour": "green",
+      "success": false,
+      "best_alignment": 0.25356969416942465,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "orange",
+      "success": false,
+      "best_alignment": 0.5730633032031427,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "white",
+      "success": false,
+      "best_alignment": 0.10726423799706625,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.34323039472635275,
+      "max_contacts": 4,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "red",
+      "success": false,
+      "best_alignment": 0.1508868910642729,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "green",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.9992412709758991,
+      "max_contacts": 3,
+      "termination_reason": "dropped"
+    },
+    {
+      "target_colour": "orange",
+      "final_top_colour": "yellow",
+      "success": false,
+      "best_alignment": 0.7164226664138013,
+      "max_contacts": 4,
+      "termination_reason": "time_limit"
+    },
+    {
+      "target_colour": "yellow",
+      "final_top_colour": "yellow",
+      "success": true,
+      "best_alignment": 0.9597506926680476,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    },
+    {
+      "target_colour": "blue",
+      "final_top_colour": "blue",
+      "success": true,
+      "best_alignment": 0.8507525348961167,
+      "max_contacts": 3,
+      "termination_reason": "target_stable"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+-r requirements.txt
+gymnasium>=1.0
+stable-baselines3>=2.6
+tensorboard>=2.18
+rich>=13.9
+tqdm>=4.67

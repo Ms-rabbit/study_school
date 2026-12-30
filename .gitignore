@@ -1,0 +1,27 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Large backup archives
+归档.zip
+
+# Public datasets (auto-downloaded by PyTorch)
+**/data/MNIST/
+
+# Training logs & intermediate checkpoints in 归档/runs (keep final strict 3deg best model)
+归档/runs/**
+!归档/runs/
+!归档/runs/ppo_bimanual_geomonly_strict3deg/
+!归档/runs/ppo_bimanual_geomonly_strict3deg/best/
+!归档/runs/ppo_bimanual_geomonly_strict3deg/best/best_model.zip

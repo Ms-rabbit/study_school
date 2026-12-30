@@ -1,0 +1,3 @@
+[submodule "1.1_drop_catch/third_party/rohand_urdf_ros2"]
+	path = 1.1_drop_catch/third_party/rohand_urdf_ros2
+	url = https://github.com/oymotion/rohand_urdf_ros2.git
